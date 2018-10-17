@@ -18,3 +18,39 @@ function mapping(ajoute2, tabMap){
       return mapping();
       }
 }
+
+
+
+HERITAGE
+ class Personne  
+{  
+  constructor(n, p, a)  
+    {      
+      this.nom = n;  
+      this.prenom = p;  
+      this.age = a;
+    } 
+   afficher() 
+    {
+    console.log(this.nom, 'joe', this.prenom, '' ); 
+    } 
+}
+
+ class Employe extends Personne  
+{   
+   constructor(n, p, a, s, ps, d)  
+  {        
+         super(n,p,a);  
+         this.poste = ps;
+         this.dateDembauche = d;
+         this.salaire = s;
+  }  
+   afficher()  
+  {
+    console.log("Nom : "+nom+" prenom : "+prenom+" age : "+age+" poste : "+poste+"dateDembauche"+date);
+   } 
+   afficherB()  
+  {   super.afficher();  
+      console.log(this.poste, 'comptable');  
+  }  
+}
